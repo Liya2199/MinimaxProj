@@ -1,0 +1,237 @@
+{
+  "_source_id": 32,
+  "sources": {
+    "Python大型实战项目研究": {
+      "https://realpython.com/flask-project/": {
+        "id": 1,
+        "publisher": "Real Python",
+        "url": "https://realpython.com/flask-project/",
+        "title": "Build a Scalable Flask Web Project From Scratch",
+        "info": "提取了Flask大型项目的架构设计（应用工厂模式、蓝图模块化）、技术栈（Flask、Jinja、HTML/CSS）、核心知识点（路由、模板继承、静态文件管理）和详细实现步骤"
+      },
+      "https://realpython.com/python-dash/": {
+        "id": 2,
+        "publisher": "Real Python",
+        "url": "https://realpython.com/python-dash/",
+        "title": "Develop Data Visualization Interfaces in Python With Dash",
+        "info": "提取了Dash数据可视化仪表板的完整架构（Flask+React.js+Plotly.js）、技术栈、功能清单（交互式图表、回调机制）、实现方法（布局定义、样式化、添加交互性）和部署流程"
+      },
+      "https://dev.to/paurakhsharma/microservice-in-python-using-fastapi-24cc": {
+        "id": 3,
+        "publisher": "DEV Community",
+        "url": "https://dev.to/paurakhsharma/microservice-in-python-using-fastapi-24cc",
+        "title": "Microservice in Python using FastAPI",
+        "info": "获取了FastAPI微服务架构的详细信息，包括微服务优缺点、数据管理模式（每服务一数据库、共享数据库、API组合）、技术栈（FastAPI、PostgreSQL、Docker、Nginx）、电影和演员服务的完整实现"
+      },
+      "https://machinelearningmastery.com/a-practical-guide-to-deploying-machine-learning-models/": {
+        "id": 4,
+        "publisher": "Machine Learning Mastery",
+        "url": "https://machinelearningmastery.com/a-practical-guide-to-deploying-machine-learning-models/",
+        "title": "A Practical Guide to Deploying Machine Learning Models",
+        "info": "提取了ML模型部署的完整流程（构建模型、创建API、容器化、云部署）、技术栈（Scikit-learn、FastAPI、Docker）、架构设计和详细实现步骤，包括云平台部署方案"
+      },
+      "https://python.plainenglish.io/how-i-built-a-fully-automated-qa-framework-in-python-to-test-web-api-and-mobile-apps-7e9ea0e4c22f": {
+        "id": 5,
+        "publisher": "Python in Plain English",
+        "url": "https://python.plainenglish.io/how-i-built-a-fully-automated-qa-framework-in-python-to-test-web-api-and-mobile-apps-7e9ea0e4c22f",
+        "title": "How I Built a Fully Automated QA Framework in Python",
+        "info": "获取了全自动化测试框架的架构（跨平台测试支持、模块化设计）、技术栈（Selenium、PyTest、Requests、Appium）、文件夹结构和核心功能（POM模式、配置管理、报告生成）"
+      },
+      "https://dev.to/gajanan0707/how-to-structure-a-large-flask-application-best-practices-for-2025-9j2": {
+        "id": 6,
+        "publisher": "DEV Community",
+        "url": "https://dev.to/gajanan0707/how-to-structure-a-large-flask-application-best-practices-for-2025-9j2",
+        "title": "How To Structure a Large Flask Application-Best Practices for 2025",
+        "info": "获取Flask大型项目2025年最佳实践，包括项目结构（app/models/routes/schemas/services/tests）、蓝图组织、CRUD操作、Marshmallow数据验证和Pytest测试"
+      },
+      "https://github.com/zhanymkanov/fastapi-best-practices": {
+        "id": 7,
+        "publisher": "GitHub",
+        "url": "https://github.com/zhanymkanov/fastapi-best-practices",
+        "title": "FastAPI Best Practices - zhanymkanov",
+        "info": "提取FastAPI最佳实践合集14k stars，包括项目结构、异步路由、Pydantic配置、依赖注入、API设计、数据库命名约定、测试设置和代码质量工具"
+      },
+      "https://medium.com/@sachinsoni600517/a-beginners-guide-to-ci-cd-for-mlops-everything-you-need-to-know-2aad8fd1c303": {
+        "id": 8,
+        "publisher": "Medium",
+        "url": "https://medium.com/@sachinsoni600517/a-beginners-guide-to-ci-cd-for-mlops-everything-you-need-to-know-2aad8fd1c303",
+        "title": "A Beginner's Guide to CI/CD for MLOps: Everything You Need to Know",
+        "info": "深入分析MLOps CI/CD流水线，包括完整架构（CI集成-CD构建推送-CD部署）、GitHub Actions工具链、AWS ECR+EC2部署、自托管Runner和详细实现步骤"
+      },
+      "https://medium.com/@kiran.sk.sdet/design-patterns-in-automation-testing-frameworks-84067626bc61": {
+        "id": 9,
+        "publisher": "Medium",
+        "url": "https://medium.com/@kiran.sk.sdet/design-patterns-in-automation-testing-frameworks-84067626bc61",
+        "title": "Design Patterns in Automation Testing Frameworks",
+        "info": "提取自动化测试框架的三大设计模式：Page Object Model (POM)增强可维护性、Singleton Pattern管理浏览器实例、Decorator Pattern添加元数据，包含完整代码示例"
+      }
+    },
+    "Python高级特性教学方法研究": {
+      "https://www.datacamp.com/tutorial/decorators-python": {
+        "id": 10,
+        "publisher": "DataCamp",
+        "url": "https://www.datacamp.com/tutorial/decorators-python",
+        "title": "How to Use Python Decorators (With Function and Class-Based Examples)",
+        "info": "提供了装饰器的渐进式教学方法：从函数作为一等公民、闭包开始，逐步深入到@语法、堆叠装饰器、带参数的装饰器、类装饰器和实际应用。强调使用functools.wraps保留元数据的最佳实践。"
+      },
+      "https://www.datacamp.com/tutorial/python-generators": {
+        "id": 11,
+        "publisher": "DataCamp",
+        "url": "https://www.datacamp.com/tutorial/python-generators",
+        "title": "Python Generators: Boosting Performance and Simplifying Code",
+        "info": "详细介绍生成器的渐进式教学：从基本概念、创建方法到高级特性（.send()/.throw()/.close()方法）。通过内存对比数据展示性能优势，提供大数据集处理、流处理、网络爬虫等实用示例。"
+      },
+      "https://realpython.com/introduction-to-python-generators/": {
+        "id": 12,
+        "publisher": "Real Python",
+        "url": "https://realpython.com/introduction-to-python-generators/",
+        "title": "How to Use Generators and yield in Python",
+        "info": "深入讲解生成器和yield关键字：yield vs return的区别、惰性迭代原理、状态保存机制、高级交互方法、构建数据管道。提供了列表vs生成器的内存对比数据（700倍差异）。"
+      },
+      "https://realpython.com/python-with-statement/": {
+        "id": 13,
+        "publisher": "Real Python",
+        "url": "https://realpython.com/python-with-statement/",
+        "title": "Python's with Statement: Manage External Resources Safely",
+        "info": "全面介绍with语句和上下文管理器：从try...finally引入with语句的优势，讲解内部工作机制、自定义上下文管理器的类和函数两种实现方式、异步上下文管理器。提供文件操作、线程锁、测量时间等多种应用场景。"
+      },
+      "https://www.datacamp.com/tutorial/writing-custom-context-managers-in-python": {
+        "id": 14,
+        "publisher": "DataCamp",
+        "url": "https://www.datacamp.com/tutorial/writing-custom-context-managers-in-python",
+        "title": "Writing Custom Context Managers in Python",
+        "info": "专注于自定义上下文管理器的教学：详细讲解__enter__和__exit__方法、基于类和基于@contextmanager装饰器的两种实现方式。提供计时器、文件管理器、数据库连接管理器等实用示例，强调错误处理和嵌套使用。"
+      },
+      "https://arjancodes.com/blog/understanding-python-metaclasses-for-advanced-class-customization/": {
+        "id": 15,
+        "publisher": "Arjan Codes",
+        "url": "https://arjancodes.com/blog/understanding-python-metaclasses-for-advanced-class-customization/",
+        "title": "Master Python Metaclasses for Advanced Class Customization",
+        "info": "采用由浅入深的教学路径：从Enum引入元类概念，讲解元类定义、目的、基础语法、实际用例（类定制、强制编码标准、自动注册、依赖注入）。介绍Python内置元类（type、ABCMeta、EnumMeta）并强调谨慎使用原则。"
+      },
+      "https://www.netguru.com/blog/python-metaclasses": {
+        "id": 16,
+        "publisher": "Netguru",
+        "url": "https://www.netguru.com/blog/python-metaclasses",
+        "title": "Mastering Python Metaclasses for Effective Object-Oriented Design",
+        "info": "总结元类的最佳实践和常见陷阱：强调审慎使用、透彻文档的重要性。列举常见错误（不必要使用、增加复杂性、元类冲突、继承错误）及规避方法。提供动态添加属性、强制约束、创建DSL等实用示例。"
+      },
+      "https://realpython.com/python-concurrency/": {
+        "id": 17,
+        "publisher": "Real Python",
+        "url": "https://realpython.com/python-concurrency/",
+        "title": "Speed Up Your Python Program With Concurrency",
+        "info": "系统讲解并发编程：区分I/O密集型和CPU密集型任务，对比多线程、异步IO、多进程三种方案。提供详细的性能数据（I/O任务：异步0.49s vs 同步14.29s；CPU任务：多进程10.02s vs 同步35.36s）。给出选择指南和最佳实践。"
+      },
+      "https://realpython.com/async-io-python/": {
+        "id": 18,
+        "publisher": "Real Python",
+        "url": "https://realpython.com/async-io-python/",
+        "title": "Python's asyncio: A Hands-On Walkthrough",
+        "info": "深度教学asyncio：从基础概念（协程、事件循环、async/await）到高级模式（协程链、生产者-消费者、异步迭代器、异步上下文管理器）。讲解asyncio工具函数（run、gather、create_task、Queue）、异常处理（ExceptionGroup、except*）和第三方库生态。"
+      }
+    },
+    "Python初学者项目案例": {
+      "https://www.freecodecamp.org/news/python-projects-for-beginners/": {
+        "id": 19,
+        "publisher": "FreeCodeCamp",
+        "url": "https://www.freecodecamp.org/news/python-projects-for-beginners/",
+        "title": "25 Python Projects for Beginners",
+        "info": "提供了25个Python初学者项目案例，包括Mad Libs、猜数字游戏、石头剪刀布、Hangman、倒计时器、密码生成器、二维码编码器、井字棋、扫雷、乒乓球、贪吃蛇、四子棋、俄罗斯方块、网络爬虫、天气程序等。每个项目都有详细描述、难度等级和涉及技术点。"
+      },
+      "https://www.dataquest.io/blog/python-projects-for-beginners/": {
+        "id": 20,
+        "publisher": "Dataquest",
+        "url": "https://www.dataquest.io/blog/python-projects-for-beginners/",
+        "title": "Python Projects: 60+ Ideas for Beginners to Advanced (2025)",
+        "info": "提供了60+个Python项目创意，从初级到高级，包括游戏开发、数据分析、Web开发、AI项目等多个类别。每个项目都标注了难度级别和所需技能。"
+      },
+      "https://www.idtech.com/blog/easy-games-to-make-in-python": {
+        "id": 21,
+        "publisher": "iD Tech",
+        "url": "https://www.idtech.com/blog/easy-games-to-make-in-python",
+        "title": "9 Easy Games to Make in Python (Perfect for Beginners)",
+        "info": "介绍了7个适合初学者学习Python的简单游戏项目，包括数字猜谜游戏、单词救援、井字棋、问答游戏、乱序单词、疯狂填词、单词阶梯等。每个游戏都有详细的概念学习和入门方法说明。"
+      },
+      "https://blog.csdn.net/ruzhila/article/details/145196927": {
+        "id": 22,
+        "publisher": "CSDN",
+        "url": "https://blog.csdn.net/ruzhila/article/details/145196927",
+        "title": "Python实战项目列表，2025年",
+        "info": "介绍了Python实战项目列表，包括网站、IP探测器、FastAPI聊天室、俄罗斯方块等项目，提供了项目描述、难度和技术要点。"
+      },
+      "https://cloud.tencent.com/developer/article/2290325": {
+        "id": 23,
+        "publisher": "腾讯云开发者社区",
+        "url": "https://cloud.tencent.com/developer/article/2290325",
+        "title": "Python编写的20个小游戏完整版",
+        "info": "提供了20个Python小游戏完整案例，包括猜数字游戏、石头剪刀布、猜单词游戎、猜词游戏、数字连连看、俄罗斯方块、贪吃蛇等，每个游戏都有详细的规则和实现思路。"
+      }
+    },
+    "Python顶级教程研究": {
+      "https://realpython.com": {
+        "id": 24,
+        "publisher": "Real Python",
+        "url": "https://realpython.com",
+        "title": "Real Python - Python教程和资源平台",
+        "info": "提供从基础到高级的Python学习路径，包含教程、视频课程、测验和学习路径。内容按技能等级（basics/intermediate/advanced）和主题分类，强调实践学习和社区互动。"
+      },
+      "https://realpython.com/learning-paths/": {
+        "id": 25,
+        "publisher": "Real Python",
+        "url": "https://realpython.com/learning-paths/",
+        "title": "Real Python学习路径",
+        "info": "详细的学习路径组织，涵盖Python核心语言（基础、中级、高级）以及Web开发、数据科学、机器学习等应用领域。每个路径包含多个精心组织的资源。"
+      },
+      "https://realpython.com/python-first-steps/": {
+        "id": 26,
+        "publisher": "Real Python",
+        "url": "https://realpython.com/python-first-steps/",
+        "title": "How to Use Python: Your First Steps",
+        "info": "展示了Real Python的教学风格：详细的逐步教程、清晰的代码示例、交互式会话、丰富的交叉引用、实用的调试建议和社区资源引导。"
+      },
+      "https://docs.python.org/3/tutorial/": {
+        "id": 27,
+        "publisher": "Python Software Foundation",
+        "url": "https://docs.python.org/3/tutorial/",
+        "title": "Python官方教程",
+        "info": "面向有编程经验的Python初学者，从解释器使用开始，逐步深入到控制流、数据结构、模块、面向对象编程和标准库。共16章，展现了系统化的知识递进。"
+      },
+      "https://automatetheboringstuff.com/2e/": {
+        "id": 28,
+        "publisher": "No Starch Press / Al Sweigart",
+        "url": "https://automatetheboringstuff.com/2e/",
+        "title": "Automate the Boring Stuff with Python (第2版)",
+        "info": "实践导向的Python教程，从基础语法到各种自动化应用（文件操作、网页爬虫、Excel、图像处理、键鼠控制等）。共24章，强调通过实际项目学习。"
+      },
+      "https://automatetheboringstuff.com/2e/chapter0/": {
+        "id": 29,
+        "publisher": "No Starch Press / Al Sweigart",
+        "url": "https://automatetheboringstuff.com/2e/chapter0/",
+        "title": "Automate the Boring Stuff - 介绍章节",
+        "info": "通过实际案例激发学习兴趣，定位目标读者为非专业程序员，强调编程的实用价值和创造性，澄清学习编程的常见误区。"
+      },
+      "https://automatetheboringstuff.com/2e/chapter1/": {
+        "id": 30,
+        "publisher": "No Starch Press / Al Sweigart",
+        "url": "https://automatetheboringstuff.com/2e/chapter1/",
+        "title": "Automate the Boring Stuff - 第1章Python基础",
+        "info": "展示互动式学习方法，从简单算术开始，强调通过REPL实践，鼓励犯错和从错误中学习，提供清晰的概念类比和实用的变量命名指导。"
+      },
+      "https://automatetheboringstuff.com/2e/chapter3/": {
+        "id": 31,
+        "publisher": "No Starch Press / Al Sweigart",
+        "url": "https://automatetheboringstuff.com/2e/chapter3/",
+        "title": "Automate the Boring Stuff - 第3章函数",
+        "info": "详细讲解函数定义、参数、返回值、作用域和异常处理。通过Zigzag小程序综合运用所学概念，提供练习题和编程项目强化学习。"
+      },
+      "https://automatetheboringstuff.com/2e/chapter9/": {
+        "id": 32,
+        "publisher": "No Starch Press / Al Sweigart",
+        "url": "https://automatetheboringstuff.com/2e/chapter9/",
+        "title": "Automate the Boring Stuff - 第9章文件读写",
+        "info": "从基础文件路径概念到实际项目（生成随机测验、多剪贴板程序）的完整教学。展示如何将概念转化为实用工具，包含详细的代码解析和步骤分解。"
+      }
+    }
+  }
+}

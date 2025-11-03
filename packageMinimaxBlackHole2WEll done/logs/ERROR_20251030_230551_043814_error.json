@@ -1,0 +1,19 @@
+{
+  "id": "ERROR_20251030_230551_043814",
+  "timestamp": "2025-10-30T23:05:51.043828",
+  "type": "error",
+  "error_type": "ValueError",
+  "error_message": "测试错误",
+  "traceback": "Traceback (most recent call last):\n  File \"/workspace/test_system.py\", line 101, in test_logger\n    raise ValueError(\"测试错误\")\nValueError: 测试错误\n",
+  "context": {
+    "test": true
+  },
+  "system_info": {
+    "platform": "Linux-5.10.134-18.al8.x86_64-x86_64-with-glibc2.36",
+    "python_version": "3.12.5 (main, Sep  5 2024, 00:16:34) [GCC 12.2.0]",
+    "working_directory": "/workspace",
+    "cpu_count": "N/A (psutil未安装)",
+    "memory_total": "N/A (psutil未安装)",
+    "disk_usage": "N/A (psutil未安装)"
+  }
+}

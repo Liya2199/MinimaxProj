@@ -1,0 +1,61 @@
+{
+  "black_hole_params": {
+    "mass": 1.5,
+    "schwarzschild_radius": 0.029220000000000003,
+    "photon_sphere_radius": 0.04383000000000001,
+    "innermost_stable_orbit": 0.08766000000000002,
+    "accretion_disk_inner": 0.08766000000000002,
+    "accretion_disk_outer": 10.0,
+    "temperature": 100000000.0,
+    "spin": 0.0
+  },
+  "color_scheme": {
+    "name": "black_hole_deep_space",
+    "description": "深空黑洞主题 - 适合黑洞和宇宙现象可视化",
+    "primary_colors": [
+      "#000000",
+      "#0a0a0a",
+      "#1a1a2e",
+      "#16213e",
+      "#0f3460",
+      "#533483",
+      "#7209b7",
+      "#f72585",
+      "#ff006e",
+      "#ffbe0b",
+      "#fb5607",
+      "#ffd60a"
+    ],
+    "accent_colors": [
+      "#ff6b35",
+      "#4a90e2",
+      "#e74c3c",
+      "#f39c12",
+      "#9b59b6",
+      "#1abc9c"
+    ]
+  },
+  "matplotlib_config": {
+    "backend": "Agg",
+    "dpi": 300,
+    "figure_size": [
+      12,
+      9
+    ],
+    "font_family": [
+      "DejaVu Sans"
+    ],
+    "math_fontset": "stix",
+    "output_directory": "output",
+    "available_fonts": {
+      "DejaVu Sans": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "Liberation Sans": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+      "Matplotlib Default": "matplotlib"
+    },
+    "quality_settings": {
+      "antialiased": true,
+      "interpolation": "bilinear",
+      "save_format": "png"
+    }
+  }
+}

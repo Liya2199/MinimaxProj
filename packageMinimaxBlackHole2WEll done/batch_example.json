@@ -1,0 +1,89 @@
+{
+  "tasks": [
+    {
+      "name": "Schwarzschild黑洞基础模拟",
+      "config": {
+        "physics": {
+          "mass": 1.0,
+          "spin": 0.0
+        },
+        "simulation": {
+          "photons": 1000,
+          "max_steps": 5000,
+          "step_size": 0.01
+        }
+      },
+      "output": "results/schwarzschild_basic.json"
+    },
+    {
+      "name": "Kerr黑洞旋转效应",
+      "config": {
+        "physics": {
+          "mass": 1.0,
+          "spin": 0.5
+        },
+        "simulation": {
+          "photons": 2000,
+          "max_steps": 10000,
+          "step_size": 0.01
+        }
+      },
+      "output": "results/kerr_spin_0.5.json"
+    },
+    {
+      "name": "高自旋黑洞",
+      "config": {
+        "physics": {
+          "mass": 1.0,
+          "spin": 0.99
+        },
+        "simulation": {
+          "photons": 1500,
+          "max_steps": 15000,
+          "step_size": 0.005
+        }
+      },
+      "output": "results/kerr_high_spin.json"
+    },
+    {
+      "name": "大质量黑洞",
+      "config": {
+        "physics": {
+          "mass": 10.0,
+          "spin": 0.0
+        },
+        "simulation": {
+          "photons": 3000,
+          "max_steps": 20000,
+          "step_size": 0.02
+        }
+      },
+      "output": "results/massive_blackhole.json"
+    },
+    {
+      "name": "高精度模拟",
+      "config": {
+        "physics": {
+          "mass": 1.0,
+          "spin": 0.8
+        },
+        "simulation": {
+          "photons": 5000,
+          "max_steps": 30000,
+          "step_size": 0.001,
+          "accuracy": 1e-8
+        }
+      },
+      "output": "results/high_precision.json"
+    }
+  ],
+  "global_settings": {
+    "output": {
+      "format": "json",
+      "save_trajectories": true
+    },
+    "logging": {
+      "level": "INFO"
+    }
+  }
+}

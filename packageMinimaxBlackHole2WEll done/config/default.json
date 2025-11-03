@@ -1,0 +1,47 @@
+{
+  "physics": {
+    "mass": 1.0,
+    "spin": 0.0,
+    "distance": 1.0,
+    "inclination": 0.0
+  },
+  "simulation": {
+    "photons": 1000,
+    "max_steps": 10000,
+    "step_size": 0.01,
+    "accuracy": 1e-06,
+    "time_limit": 300.0,
+    "initial_radius": 10.0,
+    "detection_radius": 100.0
+  },
+  "output": {
+    "format": "json",
+    "save_trajectories": true,
+    "save_visualization": true,
+    "dpi": 300,
+    "colormap": "viridis"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/system.log",
+    "console_output": true,
+    "max_size": 10485760,
+    "backup_count": 5
+  },
+  "ui": {
+    "theme": "default",
+    "window_size": [
+      1200,
+      800
+    ],
+    "auto_save": true,
+    "auto_save_interval": 300,
+    "recent_files": []
+  },
+  "advanced": {
+    "parallel_threads": 4,
+    "memory_limit": 2048,
+    "cache_enabled": true,
+    "optimization_level": 1
+  }
+}

@@ -1,0 +1,67 @@
+# Python-C++黑洞引擎集成模块依赖
+# Python-C++ Black Hole Engine Integration Module Requirements
+
+# 核心依赖
+numpy>=1.19.0              # 数值计算
+psutil>=5.7.0              # 系统和进程监控
+
+# 可选依赖（用于高级功能）
+matplotlib>=3.3.0          # 数据可视化（用于调试和示例）
+scipy>=1.5.0               # 科学计算（用于高级数值方法）
+
+# 测试依赖
+pytest>=6.0.0              # 测试框架
+pytest-cov>=2.10.0         # 代码覆盖率
+pytest-mock>=3.3.0         # Mock测试
+
+# 开发依赖
+black>=21.0.0              # 代码格式化
+flake8>=3.8.0              # 代码检查
+mypy>=0.812                # 类型检查
+
+# Jupyter支持（可选）
+jupyter>=1.0.0             # Jupyter环境
+ipywidgets>=7.5.0          # 交互式控件（用于可视化界面）
+
+# 性能分析
+memory-profiler>=0.58.0    # 内存分析
+line-profiler>=3.3.0       # 行级性能分析
+
+# 并发和异步
+concurrent-futures>=3.1.1  # 并发执行器（Python < 3.2）
+joblib>=1.0.0              # 并行计算库
+
+# 配置管理
+pyyaml>=5.4.0              # YAML配置文件支持
+python-dotenv>=0.19.0      # 环境变量管理
+
+# 日志和监控
+structlog>=21.0.0          # 结构化日志
+rich>=10.0.0               # 终端美化和进度条
+
+# 文档生成
+sphinx>=4.0.0              # 文档生成
+sphinx-rtd-theme>=0.5.0    # 文档主题
+
+# 数据序列化
+pickle-mixin>=1.0.2        # 序列化支持
+
+# C++集成工具
+setuptools>=50.0.0         # 构建工具
+wheel>=0.36.0              # 包构建工具
+cython>=0.29.0             # C扩展编译器（用于性能优化）
+
+# 安装说明
+# pip install -r requirements.txt
+
+# 核心依赖安装
+# pip install numpy psutil
+
+# 完整依赖安装（包括可视化支持）
+# pip install numpy psutil matplotlib scipy
+
+# 开发环境安装
+# pip install numpy psutil pytest pytest-cov pytest-mock
+
+# 所有依赖（包括Jupyter支持）
+# pip install -r requirements.txt

@@ -1,0 +1,53 @@
+2025-10-30 23:04:10 - BlackHoleLauncher - WARNING - main_launcher.py:86 - 黑洞模拟器不可用，将使用模拟数据
+2025-10-30 23:04:10 - BlackHoleLauncher - INFO - main_launcher.py:88 - 系统组件初始化完成
+2025-10-30 23:04:10 - BlackHoleLauncher - INFO - main_launcher.py:204 - 启动命令行模式
+2025-10-30 23:04:10 - BlackHoleLauncher - INFO - main_launcher.py:285 - 开始执行黑洞光线追踪模拟
+2025-10-30 23:04:11 - BlackHoleLauncher - INFO - main_launcher.py:316 - 模拟完成，耗时: 0.48 秒
+2025-10-30 23:04:11 - BlackHoleLauncher - INFO - main_launcher.py:404 - 结果已保存到: demo_result.json
+2025-10-30 23:04:11 - BlackHoleLauncher - INFO - main_launcher.py:224 - 命令行模式执行完成
+2025-10-31 21:04:54 - BlackHoleSystem - INFO - blackhole_system_launcher.py:279 - 🚀 黑洞模拟系统启动
+2025-10-31 21:04:54 - BlackHoleSystem - INFO - blackhole_system_launcher.py:280 - 系统版本: 2.0.0
+2025-10-31 21:04:54 - BlackHoleSystem - INFO - blackhole_system_launcher.py:281 - 启动时间: 2025-10-31 21:04:54
+2025-10-31 21:04:54 - BlackHoleSystem - INFO - blackhole_system_launcher.py:691 - 启动图形界面模式
+2025-10-31 21:04:59 - BlackHoleSystem - INFO - blackhole_system_launcher.py:846 - 开始执行黑洞光线追踪模拟
+2025-10-31 21:04:59 - BlackHoleSystem - INFO - blackhole_system_launcher.py:858 - 模拟参数: 质量=1.0, 自旋=0.0, 光线=1000
+2025-10-31 21:05:00 - BlackHoleSystem - INFO - blackhole_system_launcher.py:875 - 模拟完成，成功光线: 20/1000
+2025-10-31 21:05:09 - BlackHoleSystem - INFO - blackhole_system_launcher.py:846 - 开始执行黑洞光线追踪模拟
+2025-10-31 21:05:09 - BlackHoleSystem - INFO - blackhole_system_launcher.py:858 - 模拟参数: 质量=1.0, 自旋=0.0, 光线=1000
+2025-10-31 21:05:10 - BlackHoleSystem - INFO - blackhole_system_launcher.py:875 - 模拟完成，成功光线: 20/1000
+2025-10-31 21:05:26 - BlackHoleSystem - INFO - blackhole_system_launcher.py:846 - 开始执行黑洞光线追踪模拟
+2025-10-31 21:05:26 - BlackHoleSystem - INFO - blackhole_system_launcher.py:858 - 模拟参数: 质量=1.0, 自旋=0.0, 光线=1000
+2025-10-31 21:05:27 - BlackHoleSystem - INFO - blackhole_system_launcher.py:875 - 模拟完成，成功光线: 20/1000
+2025-10-31 21:06:04 - BlackHoleSystem - INFO - blackhole_system_launcher.py:705 - 图形界面模式完成
+2025-10-31 21:06:04 - BlackHoleSystem - INFO - blackhole_system_launcher.py:1032 - 正在清理系统资源...
+2025-10-31 21:06:04 - BlackHoleSystem - INFO - blackhole_system_launcher.py:1037 - 系统总运行时间: 69.78 秒
+2025-10-31 21:06:48 - BlackHoleSystem - INFO - blackhole_system_launcher.py:279 - 🚀 黑洞模拟系统启动
+2025-10-31 21:06:48 - BlackHoleSystem - INFO - blackhole_system_launcher.py:280 - 系统版本: 2.0.0
+2025-10-31 21:06:48 - BlackHoleSystem - INFO - blackhole_system_launcher.py:281 - 启动时间: 2025-10-31 21:06:48
+2025-10-31 21:06:48 - BlackHoleSystem - INFO - blackhole_system_launcher.py:691 - 启动图形界面模式
+2025-10-31 21:07:14 - BlackHoleSystem - INFO - blackhole_system_launcher.py:846 - 开始执行黑洞光线追踪模拟
+2025-10-31 21:07:14 - BlackHoleSystem - INFO - blackhole_system_launcher.py:858 - 模拟参数: 质量=1.0, 自旋=0.0, 光线=1000
+2025-10-31 21:07:15 - BlackHoleSystem - INFO - blackhole_system_launcher.py:875 - 模拟完成，成功光线: 20/1000
+2025-10-31 21:07:30 - BlackHoleSystem - INFO - blackhole_system_launcher.py:247 - 收到系统信号 SIGINT (Ctrl+C)，正在优雅关闭...
+2025-10-31 21:07:30 - BlackHoleSystem - INFO - blackhole_system_launcher.py:1032 - 正在清理系统资源...
+2025-10-31 21:07:30 - BlackHoleSystem - INFO - blackhole_system_launcher.py:1037 - 系统总运行时间: 42.34 秒
+2025-10-31 21:08:57 - BlackHoleSystem - INFO - blackhole_system_launcher.py:279 - 🚀 黑洞模拟系统启动
+2025-10-31 21:08:57 - BlackHoleSystem - INFO - blackhole_system_launcher.py:280 - 系统版本: 2.0.0
+2025-10-31 21:08:57 - BlackHoleSystem - INFO - blackhole_system_launcher.py:281 - 启动时间: 2025-10-31 21:08:57
+2025-10-31 21:08:57 - BlackHoleSystem - INFO - blackhole_system_launcher.py:691 - 启动图形界面模式
+2025-10-31 21:09:02 - BlackHoleSystem - INFO - blackhole_system_launcher.py:846 - 开始执行黑洞光线追踪模拟
+2025-10-31 21:09:02 - BlackHoleSystem - INFO - blackhole_system_launcher.py:858 - 模拟参数: 质量=1.0, 自旋=0.0, 光线=1000
+2025-10-31 21:09:03 - BlackHoleSystem - INFO - blackhole_system_launcher.py:875 - 模拟完成，成功光线: 20/1000
+2025-10-31 21:09:14 - BlackHoleSystem - INFO - blackhole_system_launcher.py:247 - 收到系统信号 SIGINT (Ctrl+C)，正在优雅关闭...
+2025-10-31 21:09:14 - BlackHoleSystem - INFO - blackhole_system_launcher.py:1032 - 正在清理系统资源...
+2025-10-31 21:09:14 - BlackHoleSystem - INFO - blackhole_system_launcher.py:1037 - 系统总运行时间: 16.07 秒
+2025-10-31 21:10:00 - BlackHoleSystem - INFO - blackhole_system_launcher.py:279 - 🚀 黑洞模拟系统启动
+2025-10-31 21:10:00 - BlackHoleSystem - INFO - blackhole_system_launcher.py:280 - 系统版本: 2.0.0
+2025-10-31 21:10:00 - BlackHoleSystem - INFO - blackhole_system_launcher.py:281 - 启动时间: 2025-10-31 21:10:00
+2025-10-31 21:10:00 - BlackHoleSystem - INFO - blackhole_system_launcher.py:691 - 启动图形界面模式
+2025-10-31 21:10:03 - BlackHoleSystem - INFO - blackhole_system_launcher.py:846 - 开始执行黑洞光线追踪模拟
+2025-10-31 21:10:03 - BlackHoleSystem - INFO - blackhole_system_launcher.py:858 - 模拟参数: 质量=1.0, 自旋=0.0, 光线=1000
+2025-10-31 21:10:04 - BlackHoleSystem - INFO - blackhole_system_launcher.py:875 - 模拟完成，成功光线: 20/1000
+2025-10-31 21:10:31 - BlackHoleSystem - INFO - blackhole_system_launcher.py:705 - 图形界面模式完成
+2025-10-31 21:10:31 - BlackHoleSystem - INFO - blackhole_system_launcher.py:1032 - 正在清理系统资源...
+2025-10-31 21:10:31 - BlackHoleSystem - INFO - blackhole_system_launcher.py:1037 - 系统总运行时间: 30.25 秒

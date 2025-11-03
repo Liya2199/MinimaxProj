@@ -1,0 +1,111 @@
+cmake_minimum_required(VERSION 3.16)
+project(BlackholePhysicsEngine VERSION 1.0.0 LANGUAGES CXX)
+
+# 设置C++标准
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+# 编译选项
+set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wextra -O3 -march=native")
+set(CMAKE_CXX_FLAGS_DEBUG "${CMAKE_CXX_FLAGS_DEBUG} -g -DDEBUG")
+set(CMAKE_CXX_FLAGS_RELEASE "${CMAKE_CXX_FLAGS_RELEASE} -O3 -DNDEBUG")
+
+# 寻找依赖项
+find_package(Threads REQUIRED)
+find_package(MathLibs REQUIRED)
+
+# 如果启用高精度计算
+option(ENABLE_HIGH_PRECISION "Enable high precision calculations" ON)
+
+# 如果启用OpenMP并行计算
+option(ENABLE_OPENMP "Enable OpenMP parallelization" OFF)
+if(ENABLE_OPENMP)
+    find_package(OpenMP REQUIRED)
+endif()
+
+# 源文件列表
+set(BLACKHOLE_SOURCES
+    BlackHolePhysicsEngine.cpp
+    geodesic_system.cpp
+    geodesic_solver.cpp
+    schwarzschild.cpp
+    PythonBindings.cpp
+)
+
+# 创建动态库
+add_library(blackhole SHARED ${BLACKHOLE_SOURCES})
+
+# 链接库
+target_link_libraries(blackhole 
+    Threads::Threads 
+    m
+    ${CMAKE_DL_LIBS}
+)
+
+if(ENABLE_OPENMP)
+    target_link_libraries(blackhole OpenMP::OpenMP_CXX)
+    target_compile_definitions(blackhole PRIVATE ENABLE_OPENMP=1)
+endif()
+
+if(ENABLE_HIGH_PRECISION)
+    target_compile_definitions(blackhole PRIVATE ENABLE_HIGH_PRECISION=1)
+endif()
+
+# 设置包含目录
+target_include_directories(blackhole 
+    PUBLIC 
+    ${CMAKE_CURRENT_SOURCE_DIR}
+    PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}
+)
+
+# 设置输出名称和目录
+set_target_properties(blackhole 
+    PROPERTIES
+    OUTPUT_NAME "blackhole"
+    LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}
+    RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}
+    ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}
+)
+
+# 创建Python绑定测试程序
+add_executable(python_binding_test PythonBindings.cpp ${BLACKHOLE_SOURCES})
+target_link_libraries(python_binding_test 
+    Threads::Threads 
+    m
+    ${CMAKE_DL_LIBS}
+)
+
+if(ENABLE_OPENMP)
+    target_link_libraries(python_binding_test OpenMP::OpenMP_CXX)
+endif()
+
+target_include_directories(python_binding_test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
+
+# 设置输出目录
+set_target_properties(python_binding_test 
+    PROPERTIES
+    RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}
+)
+
+# 安装规则
+install(TARGETS blackhole
+    LIBRARY DESTINATION lib
+    ARCHIVE DESTINATION lib
+)
+
+install(TARGETS python_binding_test
+    RUNTIME DESTINATION bin
+)
+
+# 打印配置信息
+message(STATUS "=============================================")
+message(STATUS "黑洞物理引擎（共享库）配置:")
+message(STATUS "  项目版本: ${PROJECT_VERSION}")
+message(STATUS "  C++标准: ${CMAKE_CXX_STANDARD}")
+message(STATUS "  编译模式: ${CMAKE_BUILD_TYPE}")
+message(STATUS "  高精度计算: ${ENABLE_HIGH_PRECISION}")
+message(STATUS "  OpenMP并行: ${ENABLE_OPENMP}")
+message(STATUS "  输出目录: ${CMAKE_BINARY_DIR}")
+message(STATUS "=============================================")
